@@ -3,7 +3,7 @@
 
 package:
   name: r-qqplotr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 080d1026523443ffab830acb9efc8d7275e571ea4bf47f5f3c6b338306ccfbf2
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
